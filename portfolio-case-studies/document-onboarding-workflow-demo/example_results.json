@@ -1,0 +1,32 @@
+{
+  "data": "fictitious metadata only",
+  "record": {
+    "document_id": "DOC-EXAMPLE-01",
+    "owner_id": "CLIENT-EXAMPLE-01",
+    "document_type": "business_sample",
+    "status": "approved"
+  },
+  "cross_client_read_denied": true,
+  "audit": [
+    {
+      "document_id": "DOC-EXAMPLE-01",
+      "action": "created",
+      "actor": "CLIENT-EXAMPLE-01"
+    },
+    {
+      "document_id": "DOC-EXAMPLE-01",
+      "action": "submitted",
+      "actor": "CLIENT-EXAMPLE-01"
+    },
+    {
+      "document_id": "DOC-EXAMPLE-01",
+      "action": "under_review",
+      "actor": "REVIEWER-EXAMPLE-01"
+    },
+    {
+      "document_id": "DOC-EXAMPLE-01",
+      "action": "approved",
+      "actor": "REVIEWER-EXAMPLE-01"
+    }
+  ]
+}

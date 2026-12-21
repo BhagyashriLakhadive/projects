@@ -1,0 +1,22 @@
+{
+  "query": "Python SQL time series forecasting RMSE",
+  "evidence": [
+    {
+      "source": "sample-A:project",
+      "excerpt": "Fictional profile A: trained regression models and evaluated time series using RMSE.",
+      "retrieval_similarity": 0.38
+    },
+    {
+      "source": "sample-A:skills",
+      "excerpt": "Fictional profile A: Python, SQL, Pandas, data cleaning and statistical analysis.",
+      "retrieval_similarity": 0.274
+    },
+    {
+      "source": "sample-C:skills",
+      "excerpt": "Fictional profile C: Power BI, dashboard design, SQL and visualization.",
+      "retrieval_similarity": 0.074
+    }
+  ],
+  "summary": "Retrieved matching fictional profile excerpts for manual review.",
+  "limitation": "Offline evidence retrieval only; not an LLM or a hiring decision."
+}

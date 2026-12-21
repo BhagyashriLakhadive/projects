@@ -1,0 +1,20 @@
+{
+  "data": "simulated",
+  "train_rows": 468,
+  "test_rows": 118,
+  "validation": "chronological 80/20, one-step rolling forecasts",
+  "models": {
+    "naive_previous_day": {
+      "mape_pct": 2.605,
+      "rmse": 5.679
+    },
+    "ridge_lags": {
+      "mape_pct": 2.197,
+      "rmse": 4.752
+    },
+    "ridge_lags_plus_simulated_sentiment": {
+      "mape_pct": 1.304,
+      "rmse": 2.849
+    }
+  }
+}

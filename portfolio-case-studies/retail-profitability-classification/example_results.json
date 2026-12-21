@@ -1,0 +1,67 @@
+{
+  "data": "simulated",
+  "train_rows": 4000,
+  "test_rows": 1000,
+  "loss_rate": 0.502,
+  "positive_class": "loss-making",
+  "confusion_matrix_order": [
+    "non-loss",
+    "loss"
+  ],
+  "models": {
+    "majority_baseline": {
+      "accuracy": 0.502,
+      "balanced_accuracy": 0.5,
+      "precision_loss": 0.502,
+      "recall_loss": 1.0,
+      "f1_loss": 0.668,
+      "roc_auc": 0.5,
+      "confusion_matrix": [
+        [
+          0,
+          498
+        ],
+        [
+          0,
+          502
+        ]
+      ]
+    },
+    "logistic_regression": {
+      "accuracy": 0.791,
+      "balanced_accuracy": 0.791,
+      "precision_loss": 0.797,
+      "recall_loss": 0.783,
+      "f1_loss": 0.79,
+      "roc_auc": 0.889,
+      "confusion_matrix": [
+        [
+          398,
+          100
+        ],
+        [
+          109,
+          393
+        ]
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.797,
+      "balanced_accuracy": 0.797,
+      "precision_loss": 0.807,
+      "recall_loss": 0.783,
+      "f1_loss": 0.795,
+      "roc_auc": 0.881,
+      "confusion_matrix": [
+        [
+          404,
+          94
+        ],
+        [
+          109,
+          393
+        ]
+      ]
+    }
+  }
+}

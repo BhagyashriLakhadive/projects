@@ -1,0 +1,37 @@
+{
+  "data": "simulated",
+  "train_rows": 990,
+  "test_rows": 249,
+  "validation": "chronological holdout; lag features rely on observed prior data",
+  "models": {
+    "seasonal_naive": {
+      "rmse_units": 12.17,
+      "r_squared": 0.688
+    },
+    "ridge": {
+      "rmse_units": 5.559,
+      "r_squared": 0.935
+    },
+    "random_forest": {
+      "rmse_units": 6.595,
+      "r_squared": 0.908
+    }
+  },
+  "illustrative_inventory_plan": {
+    "SKU-A": {
+      "estimated_3_day_demand": 312.0,
+      "example_on_hand": 70,
+      "suggested_order": 252
+    },
+    "SKU-B": {
+      "estimated_3_day_demand": 211.7,
+      "example_on_hand": 70,
+      "suggested_order": 152
+    },
+    "SKU-C": {
+      "estimated_3_day_demand": 158.1,
+      "example_on_hand": 70,
+      "suggested_order": 99
+    }
+  }
+}

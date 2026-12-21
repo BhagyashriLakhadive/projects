@@ -1,0 +1,17 @@
+{
+  "data": "simulated",
+  "transaction_lines": 4800,
+  "invoices": 4800,
+  "net_revenue": 1647093.5,
+  "estimated_contribution": 938137.5,
+  "discount_total": 47771.5,
+  "avg_invoice_value": 343.14,
+  "peak_hour_by_quantity": 20,
+  "top_category_by_revenue": "Main",
+  "menu_classes": {
+    "Plowhorse": 4,
+    "Star": 2,
+    "Dog": 1,
+    "Puzzle": 1
+  }
+}
