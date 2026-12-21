@@ -1,0 +1,38 @@
+{
+  "data": "synthetic",
+  "data_health": {
+    "duplicate_keys": 1,
+    "missing_months": 1,
+    "incomplete_months": 1,
+    "unusual_observations": 2
+  },
+  "model": "Holt-Winters",
+  "test_metrics": {
+    "MAE": 0.9130530294642926,
+    "RMSE": 1.0961944174904317,
+    "MAPE_pct": 2.3613378741019724,
+    "R2": 0.6808341391781185
+  },
+  "MASE": 0.2812804103826965,
+  "holdout_95_coverage": 1.0,
+  "scenario_estimates": [
+    {
+      "case": "Conservative",
+      "visits": 4689.8333,
+      "marketing_lakh": 2.0908,
+      "conditional_revenue_lakh": 39.8277
+    },
+    {
+      "case": "Base assumptions",
+      "visits": 4936.6667,
+      "marketing_lakh": 2.3231,
+      "conditional_revenue_lakh": 41.8089
+    },
+    {
+      "case": "Growth case",
+      "visits": 5331.6,
+      "marketing_lakh": 2.6019,
+      "conditional_revenue_lakh": 44.7975
+    }
+  ]
+}

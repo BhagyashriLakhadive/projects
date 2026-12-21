@@ -1,31 +1,25 @@
-# Demand Forecasting and Inventory Analytics
+# Demand forecasting and inventory optimization
 
-## Project context
+## Business context
 
-Independent example inspired by revenue forecasting, customer analytics and demand planning work. The original business data, source code, implementation and outcomes are not reproduced.
+The demand forecasting work at DB Indo Tech Solutions addressed the need to estimate customer demand while limiting overstock and stockouts. Sales history, seasonal patterns and promotional calendars informed the forecast; the goal was to translate a statistical prediction into practical inventory planning.
 
-## Business objective
+## Modeling workflow
 
-Estimate near-term SKU demand and illustrate how predictions can inform operational inventory planning.
+- Define the target and time grain; analyze demand history, unusual periods, promotional activity and weekly seasonality.
+- Engineer time-dependent signals from historical demand and future-known calendar or promotional information.
+- Compare conventional time series models (ARIMA), deep learning (LSTM), multivariate modeling (VAR) and additive forecasting methods including Prophet in the original project.
+- Evaluate models using **root mean squared error (RMSE)** and **R² score**. Combine complementary predictions in an ensemble, with evaluation preceding combination.
+- Use forecast demand, lead time and inventory position to support replenishment decisions.
 
-## Data and methodology
+## Public implementation
 
-Daily simulated SKU records contain a date, product ID, units, known planned price and planned promotion flag. Prepare lag-1/lag-7 demand, past rolling average, weekday and day index. Compare a seasonal-naive baseline, Ridge regression and Random Forest regression on a chronological holdout.
+[Executed notebook](walkthrough.ipynb) · [Pipeline](demo.py) · [Computed results](example_results.json)
 
-Evaluate **RMSE** in units and **R-squared (R²)** as a complementary measure of explained variance relative to a mean baseline. R² can be negative and is not classification accuracy. Test-period lags use previously observed actuals; the experiment is rolling one-step prediction, not a multi-step forecast.
+Fictional daily demand includes trend, weekly/monthly seasonality, known promotions and price variation. The notebook compares seasonal naive, conditional least-squares ARIMA, calendar/promotion regression, a two-lag VAR and a recurrent LSTM. It uses expanding-window validation, inverse validation-error ensemble weights and a 28-day unseen test. Prophet was part of the original exploration; the offline implementation uses additive Fourier regression, not the Prophet library.
 
-The illustrative order formula is max(0, estimated demand over lead time + safety stock − example starting inventory). It uses a recent mean and fictional stock; it does not claim an optimized stocking policy or a causal impact on sales or waste.
+The notebook also calculates an illustrative reorder quantity for the first seven forecast days using validation lead-time errors for safety stock. Real-world use requires lost-sales/stockout information, lead-time variability, shelf-life and transaction-level cost data. The experiment does not reproduce the original company's business impact or confidential data.
 
-## Run
+## Results on the synthetic dataset
 
-```sh
-pip install -r ../requirements.txt
-python demo.py
-```
-
-- [walkthrough.ipynb](walkthrough.ipynb)
-- [example_results.json](example_results.json) — independently measured synthetic results.
-
-## Interview preparation / limitations
-
-Be ready to explain data leakage, forecast horizon, periodicity, known future covariates, why seasonal-naive is a benchmark, relative strengths of regression and tree models, and the difference between forecast errors and business KPIs. Real inventory optimization also needs stockouts, lead-time variability, ordering costs and service-level targets.
+The lowest holdout RMSE belonged to **Calendar + promotion regression** (7.52 units, R² 0.796). The ensemble achieved RMSE 10.07 and R² 0.634. The blend did not outperform the best individual model in this run; the synthetic result is reported as measured rather than assumed to improve demand forecasting.

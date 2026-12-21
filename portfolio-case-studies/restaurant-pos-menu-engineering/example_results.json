@@ -1,17 +1,20 @@
 {
-  "data": "simulated",
-  "transaction_lines": 4800,
-  "invoices": 4800,
-  "net_revenue": 1647093.5,
-  "estimated_contribution": 938137.5,
-  "discount_total": 47771.5,
-  "avg_invoice_value": 343.14,
-  "peak_hour_by_quantity": 20,
-  "top_category_by_revenue": "Main",
-  "menu_classes": {
-    "Plowhorse": 4,
-    "Star": 2,
-    "Dog": 1,
+  "data": "synthetic",
+  "transactions": 36140,
+  "duplicates_removed": 40,
+  "rejected": 0,
+  "selected_model": "Random forest",
+  "test_metrics": {
+    "MAE": 3249.5914827611455,
+    "RMSE": 4037.506590838934,
+    "MAPE_pct": 10.907913597908577,
+    "R2": 0.06483370515959552
+  },
+  "menu_quadrants": {
+    "Star": 3,
+    "Dog": 2,
+    "Plowhorse": 2,
     "Puzzle": 1
-  }
+  },
+  "holdout_band_coverage": 0.9285714285714286
 }

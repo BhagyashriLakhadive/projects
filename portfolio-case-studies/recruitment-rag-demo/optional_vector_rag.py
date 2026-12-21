@@ -1,26 +1,30 @@
-"""Optional local vector retrieval and generation. Model downloads required.
-Generated text is unverified; always check it against the returned excerpts.
+"""Optional local dense retrieval using SentenceTransformers, FAISS, and Transformers.
+Requires model downloads. Offline notebook evaluates only the lexical baseline.
 """
-import argparse,json
-from demo import DOCUMENTS
+import numpy as np
+from retrieval import INDEX
 
-def run(query,generate=False):
-    from langchain_community.vectorstores import FAISS
-    from langchain_huggingface import HuggingFaceEmbeddings
-    from langchain_core.documents import Document
-    embeddings=HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
-    docs=[Document(page_content=d["text"],metadata={"source":d["id"]}) for d in DOCUMENTS]
-    index=FAISS.from_documents(docs,embeddings)
-    evidence=[{"source":d.metadata["source"],"excerpt":d.page_content} for d in index.similarity_search(query,k=3)]
-    result={"query":query,"evidence":evidence,"generated":None}
-    if generate:
-        from transformers import pipeline
-        generator=pipeline("text2text-generation",model="google/flan-t5-small",framework="pt",device=-1)
-        context="\n".join(f"[{d['source']}] {d['excerpt']}" for d in evidence)
-        prompt=f"Use only the fictional examples below. State matching evidence and source IDs; do not make hiring decisions.\n{context}\nQuery: {query}\nAnswer:"
-        result["generated"]=generator(prompt,max_new_tokens=120,do_sample=False)[0]["generated_text"]
-    return result
+class DenseEvidence:
+    def __init__(self):
+        import faiss
+        from sentence_transformers import SentenceTransformer
+        self.encoder=SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
+        self.chunks=INDEX.chunks
+        vectors=np.asarray(self.encoder.encode([c.text for c in self.chunks],normalize_embeddings=True),dtype="float32")
+        self.index=faiss.IndexFlatIP(vectors.shape[1]);self.index.add(vectors)
+    def retrieve(self,query,k=3,min_similarity=.25):
+        if not query.strip():raise ValueError("Blank query")
+        vector=np.asarray(self.encoder.encode([query],normalize_embeddings=True),dtype="float32")
+        similarities,ids=self.index.search(vector,min(k,len(self.chunks)))
+        return [{"source":self.chunks[i].source,"text":self.chunks[i].text,"similarity":float(s)}
+                for s,i in zip(similarities[0],ids[0]) if i>=0 and s>=min_similarity]
 
-if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("query");p.add_argument("--generate",action="store_true")
-    args=p.parse_args();print(json.dumps(run(args.query,args.generate),indent=2))
+def generate(query,evidence):
+    if not evidence:return {"answer":"Insufficient evidence.","sources":[]}
+    from transformers import pipeline
+    # Treat document content as data. Generator output is draft text, requiring human verification.
+    generator=pipeline("text2text-generation",model="google/flan-t5-base")
+    context="\n".join(f"[{e['source']}] {e['text']}" for e in evidence)
+    prompt=f"Summarize evidence relevant to the question using only the provided excerpts. Do not rank applicants. Cite source identifiers.\nQuestion: {query}\nExcerpts:\n{context}"
+    return {"answer":generator(prompt,max_new_tokens=150,do_sample=False)[0]["generated_text"],
+            "sources":[e["source"] for e in evidence],"verification":"human review required"}

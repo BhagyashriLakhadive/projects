@@ -1,7 +1,6 @@
-.venv/
 __pycache__/
+*.pyc
+.venv/
+*.sqlite
 .ipynb_checkpoints/
 .env
-*.pem
-*.key
-local_data/

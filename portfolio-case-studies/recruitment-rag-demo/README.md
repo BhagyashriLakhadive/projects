@@ -1,50 +1,31 @@
-# Fictional Profile Evidence Retrieval — Recruitment RAG Demo
+# Recruitment document understanding and evidence retrieval
 
 ## Project context
 
-This is a new, simplified example inspired by private recruitment platform work, not the original repository. All profiles are fictional. It is **not a candidate assessment, selection or hiring system**.
+Recruitment workflows often require manually reviewing unstructured resumes, identifying role-relevant experience and locating supporting evidence. My research and design work explored LLMs, retrieval-augmented generation, vector databases and multi-step AI workflows to support these tasks.
 
 ## Architecture
 
-```mermaid
-flowchart LR
- A[Fictional profile excerpts] --> B[Text index]
- Q[Role-related query] --> B
- B --> C[Retrieve matching excerpts]
- C --> D[Evidence and source IDs]
- D --> E[Manual review]
+```
+Profile documents → section parsing → source-linked chunks
+                 → retrieval index → scoped evidence retrieval
+                 → grounded summary → human review
 ```
 
-The tested offline demo uses TF-IDF cosine similarity, returns source IDs and excerpts, and produces a deterministic evidence summary. This is **retrieval, not an LLM-powered answer**. Similarity measures term overlap, not job fit, fairness, or candidate quality. Unknown queries with no matches abstain.
+The public implementation focuses on traceable evidence rather than automated hiring decisions. Fictional documents are parsed into skills, project and experience sections. TF-IDF supplies a reproducible lexical retrieval baseline. Returned excerpts retain source IDs, and unsupported queries produce an explicit insufficient-evidence response.
 
-## Run the offline demo and optional API
+## Artifacts
 
-```sh
-pip install -r ../requirements.txt
-python demo.py
-uvicorn app:app --reload
-```
+- [Executed notebook](walkthrough.ipynb): ingestion, indexed chunks, evidence retrieval, abstention and labeled retrieval evaluation (Hit@3 and MRR@3).
+- [Retrieval module](retrieval.py): document parsing, profile scoping and structured extractive evidence.
+- [FastAPI service](app.py): typed query validation and retrieval endpoint.
+- [Optional dense retrieval and generation](optional_vector_rag.py): SentenceTransformers embeddings, FAISS cosine-equivalent retrieval and a local text-generation model.
+- [Computed results](example_results.json): offline retrieval evaluation.
 
-Visit the local FastAPI interactive docs at `http://127.0.0.1:8000/docs` and try POST `/retrieve` with:
+The offline experiment runs without a downloaded language model. The optional dense retrieval and generative path requires `sentence-transformers faiss-cpu transformers torch`, model downloads and separate evaluation; its generated summaries require verification against cited source excerpts.
 
-```json
-{"query":"Python SQL time series forecasting RMSE","k":3}
-```
+The API can be run locally with `uvicorn app:app --reload` from this directory. The collection uses invented profiles, not applicant data; similarity is evidence relevance, not a candidate score. No autonomous screening, selection, rejection or production deployment is claimed.
 
-[example_results.json](example_results.json) contains output from the tested offline example.
+## Results on the synthetic dataset
 
-## Optional vector RAG
-
-`optional_vector_rag.py` shows a LangChain/FAISS local vector index with sentence-transformer embeddings, retains source excerpts, and can optionally generate a grounded response with a small local model:
-
-```sh
-pip install langchain-community langchain-huggingface faiss-cpu sentence-transformers transformers torch
-python optional_vector_rag.py "Find example Python forecasting evidence"
-python optional_vector_rag.py "Find example Python forecasting evidence" --generate
-```
-
-These optional steps require external model downloads and were syntax-checked but not executed in the test environment. The generated response is unverified; compare every claim against the evidence. No real candidate information or ranking decision should be entered.
-
-## Interview preparation / limitations
-
-Explain parsing, chunking, embedding, indexing, retrieval, source attribution, hallucination evaluation and abstention. The demo does not parse actual resumes, measure ranking quality, guarantee fairness, or establish production readiness.
+Across eight hand-labeled fictional test queries, Hit@3 was 1.00 and MRR@3 was 1.00. These are small, deliberately interpretable tests, not evidence of robust retrieval on real resumes.

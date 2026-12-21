@@ -1,37 +1,49 @@
 {
-  "data": "simulated",
-  "train_rows": 990,
-  "test_rows": 249,
-  "validation": "chronological holdout; lag features rely on observed prior data",
-  "models": {
-    "seasonal_naive": {
-      "rmse_units": 12.17,
-      "r_squared": 0.688
+  "data": "synthetic",
+  "holdout_metrics": {
+    "Calendar + promotion regression": {
+      "MAE": 6.263131617410427,
+      "RMSE": 7.518409552122688,
+      "MAPE_pct": 4.897104692458319,
+      "R2": 0.795778113483848
     },
-    "ridge": {
-      "rmse_units": 5.559,
-      "r_squared": 0.935
+    "Ensemble": {
+      "MAE": 8.446782567739879,
+      "RMSE": 10.07066809440066,
+      "MAPE_pct": 6.2913865688480435,
+      "R2": 0.6335903605010887
     },
-    "random_forest": {
-      "rmse_units": 6.595,
-      "r_squared": 0.908
+    "ARIMA": {
+      "MAE": 13.98525042049441,
+      "RMSE": 17.633191889507938,
+      "MAPE_pct": 10.402587952154068,
+      "R2": -0.12334250526661594
+    },
+    "Seasonal naive": {
+      "MAE": 16.035714285714285,
+      "RMSE": 19.562171950695337,
+      "MAPE_pct": 12.041191261725421,
+      "R2": -0.3825615314073998
+    },
+    "LSTM": {
+      "MAE": 18.193727257685435,
+      "RMSE": 23.45685134785306,
+      "MAPE_pct": 12.917782864279923,
+      "R2": -0.987878131278076
+    },
+    "VAR": {
+      "MAE": 25.386985701256524,
+      "RMSE": 30.170435204670643,
+      "MAPE_pct": 18.279069005418044,
+      "R2": -2.288618340688175
     }
   },
-  "illustrative_inventory_plan": {
-    "SKU-A": {
-      "estimated_3_day_demand": 312.0,
-      "example_on_hand": 70,
-      "suggested_order": 252
-    },
-    "SKU-B": {
-      "estimated_3_day_demand": 211.7,
-      "example_on_hand": 70,
-      "suggested_order": 152
-    },
-    "SKU-C": {
-      "estimated_3_day_demand": 158.1,
-      "example_on_hand": 70,
-      "suggested_order": 99
-    }
-  }
+  "ensemble_weights": {
+    "Calendar + promotion regression": 0.6133084955191516,
+    "ARIMA": 0.12813461071673254,
+    "LSTM": 0.10760985026516602,
+    "Seasonal naive": 0.0898229820658065,
+    "VAR": 0.061124061433143334
+  },
+  "illustrative_reorder_units": 359
 }

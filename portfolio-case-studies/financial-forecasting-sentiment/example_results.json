@@ -1,20 +1,25 @@
 {
-  "data": "simulated",
-  "train_rows": 468,
-  "test_rows": 118,
-  "validation": "chronological 80/20, one-step rolling forecasts",
-  "models": {
-    "naive_previous_day": {
-      "mape_pct": 2.605,
-      "rmse": 5.679
+  "data": "synthetic; sentiment simulated",
+  "lookback_sessions": 60,
+  "test_metrics": {
+    "LSTM price/volume/macro": {
+      "MAE": 3.7618894159389344,
+      "RMSE": 4.811790193630253,
+      "MAPE_pct": 2.841515894566097,
+      "R2": 0.5149020278557077
     },
-    "ridge_lags": {
-      "mape_pct": 2.197,
-      "rmse": 4.752
+    "LSTM + sentiment": {
+      "MAE": 3.656558209737857,
+      "RMSE": 4.625648662506782,
+      "MAPE_pct": 2.761491326839347,
+      "R2": 0.5517075960399541
     },
-    "ridge_lags_plus_simulated_sentiment": {
-      "mape_pct": 1.304,
-      "rmse": 2.849
+    "Previous close": {
+      "MAE": 0.5911902139634332,
+      "RMSE": 0.7244871697390571,
+      "MAPE_pct": 0.46478486802335495,
+      "R2": 0.9890029172954604
     }
-  }
+  },
+  "relative_mape_reduction_pct": 2.8162632445513656
 }

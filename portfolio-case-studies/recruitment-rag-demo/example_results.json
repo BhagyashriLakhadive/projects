@@ -1,22 +1,30 @@
 {
-  "query": "Python SQL time series forecasting RMSE",
-  "evidence": [
-    {
-      "source": "sample-A:project",
-      "excerpt": "Fictional profile A: trained regression models and evaluated time series using RMSE.",
-      "retrieval_similarity": 0.38
-    },
-    {
-      "source": "sample-A:skills",
-      "excerpt": "Fictional profile A: Python, SQL, Pandas, data cleaning and statistical analysis.",
-      "retrieval_similarity": 0.274
-    },
-    {
-      "source": "sample-C:skills",
-      "excerpt": "Fictional profile C: Power BI, dashboard design, SQL and visualization.",
-      "retrieval_similarity": 0.074
-    }
-  ],
-  "summary": "Retrieved matching fictional profile excerpts for manual review.",
-  "limitation": "Offline evidence retrieval only; not an LLM or a hiring decision."
+  "data": "fictional profiles",
+  "profiles": 4,
+  "chunks": 12,
+  "retrieval_metrics": {
+    "hit_at_3": 1.0,
+    "MRR_at_3": 1.0
+  },
+  "no_evidence_status": "insufficient_evidence",
+  "example": {
+    "query": "expanding-window validation ARIMA RMSE",
+    "profile_scope": "P001",
+    "evidence": [
+      {
+        "source": "P001:project",
+        "profile_id": "P001",
+        "section": "Project",
+        "text": "Built demand prediction using lag features, expanding-window validation, ARIMA and RMSE.",
+        "similarity": 0.65465
+      }
+    ],
+    "grounded_summary": [
+      {
+        "claim": "Built demand prediction using lag features, expanding-window validation, ARIMA and RMSE.",
+        "source": "P001:project"
+      }
+    ],
+    "status": "evidence_found"
+  }
 }
