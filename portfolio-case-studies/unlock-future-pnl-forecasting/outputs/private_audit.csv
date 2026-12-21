@@ -1,0 +1,271 @@
+company_id,partition,cohort,observed_annual_periods,reported_quarters,quality_notes,status,reason,peer_count,peer_source
+PRIVATE_0121,validation,zero_history,0,0,,forecasted,eligible observable anchor,33.0,cluster_and_industry
+PRIVATE_0117,validation,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0188,validation,two_annual,2,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0561,validation,four_annual,4,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0426,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0309,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0233,validation,zero_history,0,0,,forecasted,eligible observable anchor,18.0,cluster_and_industry
+PRIVATE_0174,validation,one_annual,1,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0045,validation,two_annual,2,0,,forecasted,eligible observable anchor,14.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0613,validation,four_annual,4,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0217,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0330,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0073,validation,zero_history,0,0,,forecasted,eligible observable anchor,16.0,cluster_and_industry
+PRIVATE_0075,validation,one_annual,1,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0008,validation,two_annual,2,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0193,validation,four_annual,4,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0623,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0522,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0433,validation,zero_history,0,0,,forecasted,eligible observable anchor,18.0,cluster_and_industry
+PRIVATE_0465,validation,one_annual,1,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0405,validation,two_annual,2,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0032,validation,four_annual,4,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0537,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0558,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0218,validation,zero_history,0,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry
+PRIVATE_0063,validation,one_annual,1,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0373,validation,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0026,validation,four_annual,4,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0416,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0483,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0054,validation,zero_history,0,0,,forecasted,eligible observable anchor,19.0,cluster_and_industry
+PRIVATE_0042,validation,one_annual,1,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0028,validation,two_annual,2,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0055,validation,four_annual,4,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0546,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0137,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0461,validation,zero_history,0,0,,forecasted,eligible observable anchor,24.0,cluster_and_industry
+PRIVATE_0014,validation,one_annual,1,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0317,validation,two_annual,2,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0578,validation,four_annual,4,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0446,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0417,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0141,validation,zero_history,0,0,,forecasted,eligible observable anchor,22.0,cluster_and_industry
+PRIVATE_0497,validation,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0059,validation,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0451,validation,four_annual,4,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0467,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0535,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0401,validation,zero_history,0,0,,forecasted,eligible observable anchor,24.0,cluster_and_industry
+PRIVATE_0632,validation,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0163,validation,two_annual,2,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0159,validation,four_annual,4,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0136,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0418,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0229,validation,zero_history,0,0,,forecasted,eligible observable anchor,16.0,cluster_and_industry
+PRIVATE_0053,validation,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0243,validation,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0290,validation,four_annual,4,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0153,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0030,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0149,validation,zero_history,0,0,,forecasted,eligible observable anchor,19.0,cluster_and_industry
+PRIVATE_0110,validation,one_annual,1,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0616,validation,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0350,validation,four_annual,4,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0515,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0604,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0074,validation,zero_history,0,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry
+PRIVATE_0365,validation,one_annual,1,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0622,validation,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0099,validation,four_annual,4,0,,forecasted,eligible observable anchor,20.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0360,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0412,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0092,validation,zero_history,0,0,,forecasted,eligible observable anchor,19.0,cluster_and_industry
+PRIVATE_0590,validation,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0178,validation,two_annual,2,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0201,validation,four_annual,4,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0167,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0562,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0432,validation,zero_history,0,0,,forecasted,eligible observable anchor,20.0,cluster_and_industry
+PRIVATE_0196,validation,one_annual,1,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0101,validation,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0107,validation,four_annual,4,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0109,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0225,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0385,validation,zero_history,0,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry
+PRIVATE_0525,validation,one_annual,1,0,,forecasted,eligible observable anchor,14.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0480,validation,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0281,validation,four_annual,4,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0098,validation,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0326,validation,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0259,calibration,zero_history,0,0,,forecasted,eligible observable anchor,20.0,cluster_and_industry
+PRIVATE_0626,calibration,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0415,calibration,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0450,calibration,four_annual,4,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0366,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0238,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0128,calibration,zero_history,0,0,,forecasted,eligible observable anchor,19.0,cluster_and_industry
+PRIVATE_0456,calibration,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0533,calibration,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0534,calibration,four_annual,4,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0353,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0381,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0235,calibration,zero_history,0,0,,forecasted,eligible observable anchor,19.0,cluster_and_industry
+PRIVATE_0544,calibration,one_annual,1,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0485,calibration,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0386,calibration,four_annual,4,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0280,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0277,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0500,calibration,zero_history,0,0,,forecasted,eligible observable anchor,16.0,cluster_and_industry
+PRIVATE_0566,calibration,one_annual,1,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0595,calibration,two_annual,2,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0116,calibration,four_annual,4,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0580,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0183,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0484,calibration,zero_history,0,0,,forecasted,eligible observable anchor,14.0,cluster_and_industry
+PRIVATE_0285,calibration,one_annual,1,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0629,calibration,two_annual,2,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0228,calibration,four_annual,4,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0391,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0236,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0156,calibration,zero_history,0,0,,forecasted,eligible observable anchor,18.0,cluster_and_industry
+PRIVATE_0504,calibration,one_annual,1,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0337,calibration,two_annual,2,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0256,calibration,four_annual,4,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0325,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0304,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0439,calibration,zero_history,0,0,,forecasted,eligible observable anchor,24.0,cluster_and_industry
+PRIVATE_0389,calibration,one_annual,1,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0438,calibration,two_annual,2,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0503,calibration,four_annual,4,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0266,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0574,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0253,calibration,zero_history,0,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry
+PRIVATE_0610,calibration,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0476,calibration,two_annual,2,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0358,calibration,four_annual,4,0,,forecasted,eligible observable anchor,20.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0307,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0499,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0222,calibration,zero_history,0,0,,forecasted,eligible observable anchor,16.0,cluster_and_industry
+PRIVATE_0097,calibration,one_annual,1,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0093,calibration,two_annual,2,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0072,calibration,four_annual,4,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0495,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0520,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0404,calibration,zero_history,0,0,,forecasted,eligible observable anchor,20.0,cluster_and_industry
+PRIVATE_0278,calibration,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0419,calibration,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0206,calibration,four_annual,4,0,,forecasted,eligible observable anchor,20.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0567,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0378,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0047,calibration,zero_history,0,0,,forecasted,eligible observable anchor,33.0,cluster_and_industry
+PRIVATE_0282,calibration,one_annual,1,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0305,calibration,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0400,calibration,four_annual,4,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0314,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0368,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0131,calibration,zero_history,0,0,,forecasted,eligible observable anchor,24.0,cluster_and_industry
+PRIVATE_0292,calibration,one_annual,1,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0478,calibration,two_annual,2,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0195,calibration,four_annual,4,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0112,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0129,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0200,calibration,zero_history,0,0,,forecasted,eligible observable anchor,33.0,cluster_and_industry
+PRIVATE_0162,calibration,one_annual,1,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0383,calibration,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0155,calibration,four_annual,4,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0463,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0512,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0240,calibration,zero_history,0,0,,forecasted,eligible observable anchor,18.0,cluster_and_industry
+PRIVATE_0210,calibration,one_annual,1,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0469,calibration,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0496,calibration,four_annual,4,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0603,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0216,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0506,calibration,zero_history,0,0,,forecasted,eligible observable anchor,24.0,cluster_and_industry
+PRIVATE_0177,calibration,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0452,calibration,two_annual,2,0,,forecasted,eligible observable anchor,20.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0037,calibration,four_annual,4,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0549,calibration,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0133,calibration,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0068,test,zero_history,0,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry
+PRIVATE_0315,test,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0539,test,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0633,test,four_annual,4,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0009,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,20.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0585,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0296,test,zero_history,0,0,,forecasted,eligible observable anchor,20.0,cluster_and_industry
+PRIVATE_0152,test,one_annual,1,0,,forecasted,eligible observable anchor,14.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0327,test,two_annual,2,0,,forecasted,eligible observable anchor,20.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0318,test,four_annual,4,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0588,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0490,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0332,test,zero_history,0,0,,forecasted,eligible observable anchor,18.0,cluster_and_industry
+PRIVATE_0025,test,one_annual,1,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0631,test,two_annual,2,0,,forecasted,eligible observable anchor,20.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0079,test,four_annual,4,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0396,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0263,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0348,test,zero_history,0,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry
+PRIVATE_0244,test,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0382,test,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0219,test,four_annual,4,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0481,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,20.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0111,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0058,test,zero_history,0,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry
+PRIVATE_0237,test,one_annual,1,0,,forecasted,eligible observable anchor,20.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0284,test,two_annual,2,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0609,test,four_annual,4,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0186,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0187,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0220,test,zero_history,0,0,,forecasted,eligible observable anchor,14.0,cluster_and_industry
+PRIVATE_0288,test,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0165,test,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0329,test,four_annual,4,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0083,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0429,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0424,test,zero_history,0,0,,forecasted,eligible observable anchor,13.0,cluster_and_industry
+PRIVATE_0356,test,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0440,test,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0582,test,four_annual,4,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0005,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0618,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0498,test,zero_history,0,0,,forecasted,eligible observable anchor,16.0,cluster_and_industry
+PRIVATE_0394,test,one_annual,1,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0409,test,two_annual,2,0,,forecasted,eligible observable anchor,14.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0062,test,four_annual,4,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0554,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0545,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0577,test,zero_history,0,0,,forecasted,eligible observable anchor,16.0,cluster_and_industry
+PRIVATE_0132,test,one_annual,1,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0010,test,two_annual,2,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0550,test,four_annual,4,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0510,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0596,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0209,test,zero_history,0,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry
+PRIVATE_0471,test,one_annual,1,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0398,test,two_annual,2,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0076,test,four_annual,4,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0077,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0091,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0473,test,zero_history,0,0,,forecasted,eligible observable anchor,14.0,cluster_and_industry
+PRIVATE_0308,test,one_annual,1,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0611,test,two_annual,2,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0108,test,four_annual,4,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0301,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0160,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0283,test,zero_history,0,0,,forecasted,eligible observable anchor,33.0,cluster_and_industry
+PRIVATE_0067,test,one_annual,1,0,,forecasted,eligible observable anchor,20.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0589,test,two_annual,2,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0324,test,four_annual,4,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0620,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0204,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0619,test,zero_history,0,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry
+PRIVATE_0173,test,one_annual,1,0,,forecasted,eligible observable anchor,11.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0564,test,two_annual,2,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0257,test,four_annual,4,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0056,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0555,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0528,test,zero_history,0,0,,forecasted,eligible observable anchor,24.0,cluster_and_industry
+PRIVATE_0474,test,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0331,test,two_annual,2,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0475,test,four_annual,4,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0575,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0249,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,
+PRIVATE_0460,test,zero_history,0,0,,forecasted,eligible observable anchor,18.0,cluster_and_industry
+PRIVATE_0264,test,one_annual,1,0,,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0323,test,two_annual,2,0,,forecasted,eligible observable anchor,12.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0242,test,four_annual,4,0,,forecasted,eligible observable anchor,15.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0477,test,mixed_quarterly,2,11,incomplete_quarters_not_annualized,forecasted,eligible observable anchor,10.0,cluster_and_industry+observed_financial_neighbors
+PRIVATE_0340,test,no_size_anchor,0,0,,abstained,No financial history and no independently observed size anchor,,

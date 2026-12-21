@@ -1,0 +1,23 @@
+{
+  "synthetic_companies": 640,
+  "company_partitions": {
+    "train": 370,
+    "validation": 90,
+    "calibration": 90,
+    "test": 90
+  },
+  "selected_cluster_count": 4,
+  "silhouette": 0.24367142970497466,
+  "training_examples": 7400,
+  "cohort_model_selection": {
+    "four_annual": "peer_shrinkage",
+    "mixed_quarterly": "peer_shrinkage",
+    "one_annual": "peer_shrinkage",
+    "two_annual": "peer_shrinkage",
+    "zero_history": "flat_baseline"
+  },
+  "test_forecasted_companies": 75,
+  "test_abstained_companies": 15,
+  "test_revenue_band_coverage": 0.76,
+  "max_statement_identity_error": 0.0
+}

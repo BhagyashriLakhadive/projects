@@ -1,0 +1,10 @@
+company_id,industry,quarters,chosen_model,calibration_model,holdout_model,final_model,validation_loss,holdout_loss,calibration_fallback,holdout_fallback,final_fallback
+LISTED_01,Manufacturing,84,seasonal_naive,seasonal_naive,seasonal_naive,seasonal_naive,0.20142776204383553,0.3932748478920834,,,
+LISTED_02,Technology,88,var_1,var_1,var_1,var_1,0.25372187203445695,0.5579854856997499,,,
+LISTED_03,Retail,92,var_2,var_2,var_2,var_2,0.6889372899601852,2.005991571388219,,,
+LISTED_04,Services,96,seasonal_naive,seasonal_naive,seasonal_naive,seasonal_naive,0.24388687662087105,0.14415988492013126,,,
+LISTED_05,Healthcare,100,var_1,var_1,var_1,var_1,0.2316298284901481,0.17766809152753293,,,
+LISTED_06,Manufacturing,84,seasonal_naive,seasonal_naive,seasonal_naive,seasonal_naive,0.2104443620864841,0.257342376079332,,,
+LISTED_07,Technology,92,var_2,var_2,var_2,var_2,0.3422623417773795,0.37803260192125854,,,
+LISTED_08,Retail,96,seasonal_naive,seasonal_naive,seasonal_naive,seasonal_naive,0.8124712639423907,0.2618154247569139,,,
+LISTED_09,Services,100,holt_winters,holt_winters,holt_winters,holt_winters,0.2410269399003083,0.28510526225742766,,,

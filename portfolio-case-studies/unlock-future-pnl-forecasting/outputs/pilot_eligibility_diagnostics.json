@@ -1,0 +1,1624 @@
+[
+  {
+    "company_id": "LISTED_01",
+    "model": "seasonal_naive",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_01",
+    "model": "seasonal_naive",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_01",
+    "model": "seasonal_naive",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_01",
+    "model": "holt_damped",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_01",
+    "model": "holt_damped",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_01",
+    "model": "holt_damped",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_01",
+    "model": "holt_winters",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_01",
+    "model": "holt_winters",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_01",
+    "model": "holt_winters",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_01",
+    "model": "var_1",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 15.226644691228833,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.0075489183865887445,
+      0.0013151378748467977,
+      1.0808968192470765e-08,
+      7.957774106178353e-11,
+      6.855343070782054e-08,
+      1.6006774812628212e-07,
+      2.0863513295278377e-09
+    ]
+  },
+  {
+    "company_id": "LISTED_01",
+    "model": "var_1",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 14.911694833024667,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.0037020506660134875,
+      0.0004732505136424287,
+      1.5041616625593585e-11,
+      2.831327486177509e-08,
+      7.337545359507872e-11,
+      3.517894662684333e-08,
+      1.615468237593129e-07
+    ]
+  },
+  {
+    "company_id": "LISTED_01",
+    "model": "var_1",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 15.697043995962755,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.0015152453095347955,
+      0.0006399679068706482,
+      1.5733439861373664e-13,
+      8.127604715601665e-10,
+      8.458443323688662e-09,
+      7.531394553428036e-09,
+      9.800961776437516e-08
+    ]
+  },
+  {
+    "company_id": "LISTED_01",
+    "model": "var_2",
+    "origin": "2014Q4",
+    "status": "ineligible",
+    "reason": "insufficient observations for VAR(2): 41 vs 45"
+  },
+  {
+    "company_id": "LISTED_01",
+    "model": "var_2",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 20.689766925571945,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.0037020506660134875,
+      0.0004732505136424287,
+      1.5041616625593585e-11,
+      2.831327486177509e-08,
+      7.337545359507872e-11,
+      3.517894662684333e-08,
+      1.615468237593129e-07
+    ]
+  },
+  {
+    "company_id": "LISTED_01",
+    "model": "var_2",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 22.047532010157465,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.0015152453095347955,
+      0.0006399679068706482,
+      1.5733439861373664e-13,
+      8.127604715601665e-10,
+      8.458443323688662e-09,
+      7.531394553428036e-09,
+      9.800961776437516e-08
+    ]
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "seasonal_naive",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "seasonal_naive",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "seasonal_naive",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "holt_damped",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "holt_damped",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "holt_damped",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "holt_winters",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "holt_winters",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "holt_winters",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "var_1",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 4.083541295692395,
+    "stable": true,
+    "adf_difference_p_values": [
+      4.548665705326395e-12,
+      1.4547506941266614e-13,
+      1.1624229500092829e-08,
+      3.3714861751480658e-06,
+      2.5597519184691083e-12,
+      2.1100793269649566e-06,
+      2.2655802032080337e-13
+    ]
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "var_1",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 3.835026773423096,
+    "stable": true,
+    "adf_difference_p_values": [
+      9.700577614309136e-14,
+      5.8616753874299025e-15,
+      2.7900962173707258e-08,
+      5.6646862717994797e-08,
+      5.000152135682386e-14,
+      2.5710168085548614e-08,
+      2.3366642409818422e-05
+    ]
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "var_1",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 3.8162144871971804,
+    "stable": true,
+    "adf_difference_p_values": [
+      1.8339997830951688e-14,
+      2.6588196461527947e-10,
+      2.490391396475327e-10,
+      1.884480724227952e-09,
+      1.4784771314011093e-15,
+      6.084960198407803e-27,
+      1.9482001577062297e-07
+    ]
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "var_2",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 8.736143336887823,
+    "stable": true,
+    "adf_difference_p_values": [
+      4.548665705326395e-12,
+      1.4547506941266614e-13,
+      1.1624229500092829e-08,
+      3.3714861751480658e-06,
+      2.5597519184691083e-12,
+      2.1100793269649566e-06,
+      2.2655802032080337e-13
+    ]
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "var_2",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 8.644213899138327,
+    "stable": true,
+    "adf_difference_p_values": [
+      9.700577614309136e-14,
+      5.8616753874299025e-15,
+      2.7900962173707258e-08,
+      5.6646862717994797e-08,
+      5.000152135682386e-14,
+      2.5710168085548614e-08,
+      2.3366642409818422e-05
+    ]
+  },
+  {
+    "company_id": "LISTED_02",
+    "model": "var_2",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 7.071542825073647,
+    "stable": true,
+    "adf_difference_p_values": [
+      1.8339997830951688e-14,
+      2.6588196461527947e-10,
+      2.490391396475327e-10,
+      1.884480724227952e-09,
+      1.4784771314011093e-15,
+      6.084960198407803e-27,
+      1.9482001577062297e-07
+    ]
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "seasonal_naive",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "seasonal_naive",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "seasonal_naive",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "holt_damped",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "holt_damped",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "holt_damped",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "holt_winters",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "holt_winters",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "holt_winters",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "var_1",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 15.162597001408969,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.04861081506490526,
+      0.02222441889028267,
+      8.451312907685398e-11,
+      3.129392322228238e-13,
+      2.9685763773217522e-08,
+      4.5564264281975393e-10,
+      2.126458203043727e-18
+    ]
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "var_1",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 14.984038644130234,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.05639849895198502,
+      0.008628314716387286,
+      7.564006213444498e-13,
+      3.4077693919161985e-08,
+      4.302629365012239e-08,
+      5.064801607976231e-11,
+      2.391245875380761e-08
+    ]
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "var_1",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 14.804480772543444,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.02418361979367451,
+      0.0030729610694304054,
+      6.764055358552477e-15,
+      4.384707004597438e-10,
+      1.7975047229485957e-11,
+      1.0537745170879665e-09,
+      5.823537047896693e-22
+    ]
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "var_2",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 22.83462703175769,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.04861081506490526,
+      0.02222441889028267,
+      8.451312907685398e-11,
+      3.129392322228238e-13,
+      2.9685763773217522e-08,
+      4.5564264281975393e-10,
+      2.126458203043727e-18
+    ]
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "var_2",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 24.09723041391904,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.05639849895198502,
+      0.008628314716387286,
+      7.564006213444498e-13,
+      3.4077693919161985e-08,
+      4.302629365012239e-08,
+      5.064801607976231e-11,
+      2.391245875380761e-08
+    ]
+  },
+  {
+    "company_id": "LISTED_03",
+    "model": "var_2",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 23.787145241991276,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.02418361979367451,
+      0.0030729610694304054,
+      6.764055358552477e-15,
+      4.384707004597438e-10,
+      1.7975047229485957e-11,
+      1.0537745170879665e-09,
+      5.823537047896693e-22
+    ]
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "seasonal_naive",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "seasonal_naive",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "seasonal_naive",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "holt_damped",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "holt_damped",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "holt_damped",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "holt_winters",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "holt_winters",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "holt_winters",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "var_1",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 11.011173924071038,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.0031420747422357047,
+      8.20891917164111e-19,
+      3.777642326901148e-22,
+      0.0007056721627716593,
+      6.99794280716538e-13,
+      1.5990580247962036e-06,
+      5.0959471242458376e-11
+    ]
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "var_1",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 10.425814350464746,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.0021144444310078844,
+      5.221855440176828e-21,
+      2.2917013380086695e-26,
+      1.0042095306177668e-12,
+      4.723479687989293e-14,
+      6.911262346874041e-09,
+      2.4143012045275515e-11
+    ]
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "var_1",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 10.663659745476677,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.001568758447400098,
+      2.0191210010307155e-24,
+      0.00015493392726939828,
+      1.845605600976787e-15,
+      1.1340251159858782e-16,
+      1.374120277187769e-13,
+      3.0742854922815996e-12
+    ]
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "var_2",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 15.123401695831488,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.0031420747422357047,
+      8.20891917164111e-19,
+      3.777642326901148e-22,
+      0.0007056721627716593,
+      6.99794280716538e-13,
+      1.5990580247962036e-06,
+      5.0959471242458376e-11
+    ]
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "var_2",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 15.157156858543486,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.0021144444310078844,
+      5.221855440176828e-21,
+      2.2917013380086695e-26,
+      1.0042095306177668e-12,
+      4.723479687989293e-14,
+      6.911262346874041e-09,
+      2.4143012045275515e-11
+    ]
+  },
+  {
+    "company_id": "LISTED_04",
+    "model": "var_2",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 15.30905326960666,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.001568758447400098,
+      2.0191210010307155e-24,
+      0.00015493392726939828,
+      1.845605600976787e-15,
+      1.1340251159858782e-16,
+      1.374120277187769e-13,
+      3.0742854922815996e-12
+    ]
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "seasonal_naive",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "seasonal_naive",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "seasonal_naive",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "holt_damped",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "holt_damped",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "holt_damped",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "holt_winters",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "holt_winters",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "holt_winters",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "var_1",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 3.9293295138199587,
+    "stable": true,
+    "adf_difference_p_values": [
+      2.8338135422175225e-08,
+      6.144778847434837e-10,
+      3.018965255353797e-13,
+      2.1525054393913746e-09,
+      5.6907905533169907e-08,
+      2.412842346973011e-13,
+      2.18232974156683e-16
+    ]
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "var_1",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 3.960772127178543,
+    "stable": true,
+    "adf_difference_p_values": [
+      3.225476032851598e-09,
+      1.5404699892508345e-10,
+      2.0779006603644622e-14,
+      2.8451489855731003e-11,
+      2.726199225239678e-08,
+      2.685814131395028e-09,
+      1.2429467642128308e-11
+    ]
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "var_1",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 3.8743083256056616,
+    "stable": true,
+    "adf_difference_p_values": [
+      7.547623321676688e-11,
+      5.54099450993938e-13,
+      5.168965092987281e-16,
+      1.182813818192338e-10,
+      2.626272131848008e-09,
+      3.771327597352762e-12,
+      5.641441610277749e-26
+    ]
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "var_2",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 5.382894266961405,
+    "stable": true,
+    "adf_difference_p_values": [
+      2.8338135422175225e-08,
+      6.144778847434837e-10,
+      3.018965255353797e-13,
+      2.1525054393913746e-09,
+      5.6907905533169907e-08,
+      2.412842346973011e-13,
+      2.18232974156683e-16
+    ]
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "var_2",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 5.962060956292413,
+    "stable": true,
+    "adf_difference_p_values": [
+      3.225476032851598e-09,
+      1.5404699892508345e-10,
+      2.0779006603644622e-14,
+      2.8451489855731003e-11,
+      2.726199225239678e-08,
+      2.685814131395028e-09,
+      1.2429467642128308e-11
+    ]
+  },
+  {
+    "company_id": "LISTED_05",
+    "model": "var_2",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 5.8659193781084955,
+    "stable": true,
+    "adf_difference_p_values": [
+      7.547623321676688e-11,
+      5.54099450993938e-13,
+      5.168965092987281e-16,
+      1.182813818192338e-10,
+      2.626272131848008e-09,
+      3.771327597352762e-12,
+      5.641441610277749e-26
+    ]
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "seasonal_naive",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "seasonal_naive",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "seasonal_naive",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "holt_damped",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "holt_damped",
+    "origin": "2016Q4",
+    "status": "ineligible",
+    "reason": "Optimization failed to converge. Check mle_retvals."
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "holt_damped",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "holt_winters",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "holt_winters",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "holt_winters",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "var_1",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 10.847698702929375,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.1183788214564146,
+      0.03289588822723469,
+      4.0460437858714656e-10,
+      2.4841981215344844e-10,
+      1.3127457019113943e-07,
+      1.1185649197573764e-08,
+      1.1483755518495474e-06
+    ]
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "var_1",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 11.426714268404181,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.04157741907151005,
+      0.017232429828101397,
+      1.6997117624555476e-10,
+      1.4905660330273607e-13,
+      4.283086801148779e-13,
+      9.435724595852139e-07,
+      4.381945719720385e-08
+    ]
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "var_1",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 11.59162934193339,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.008556961215745866,
+      0.006764818959314485,
+      2.860965638644191e-13,
+      5.008067254323112e-15,
+      2.2666607462715447e-15,
+      1.76943831940025e-08,
+      4.509040387274633e-08
+    ]
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "var_2",
+    "origin": "2014Q4",
+    "status": "ineligible",
+    "reason": "insufficient observations for VAR(2): 41 vs 45"
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "var_2",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 19.206047126773736,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.04157741907151005,
+      0.017232429828101397,
+      1.6997117624555476e-10,
+      1.4905660330273607e-13,
+      4.283086801148779e-13,
+      9.435724595852139e-07,
+      4.381945719720385e-08
+    ]
+  },
+  {
+    "company_id": "LISTED_06",
+    "model": "var_2",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 17.992457292598925,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.008556961215745866,
+      0.006764818959314485,
+      2.860965638644191e-13,
+      5.008067254323112e-15,
+      2.2666607462715447e-15,
+      1.76943831940025e-08,
+      4.509040387274633e-08
+    ]
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "seasonal_naive",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "seasonal_naive",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "seasonal_naive",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "holt_damped",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "holt_damped",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "holt_damped",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "holt_winters",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "holt_winters",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "holt_winters",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "var_1",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 10.1377057305253,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.09082994487134838,
+      6.251120330906713e-08,
+      3.549415893817847e-11,
+      4.975209557356587e-14,
+      3.3720670499645295e-09,
+      5.541906824924912e-09,
+      4.346117943249513e-06
+    ]
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "var_1",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 10.084916846722269,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.027060420396761927,
+      1.202701736353061e-24,
+      0.000405359969209619,
+      3.4186243969917145e-17,
+      2.2994984884083983e-10,
+      1.1318565472066595e-06,
+      3.5137934433443525e-07
+    ]
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "var_1",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 9.974319238598953,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.004483019391260441,
+      4.525397728470717e-25,
+      9.825146714285176e-05,
+      7.30114151631771e-19,
+      3.8280804797846757e-13,
+      1.7240446774992849e-09,
+      1.3714909687514535e-07
+    ]
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "var_2",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 16.579926909764396,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.09082994487134838,
+      6.251120330906713e-08,
+      3.549415893817847e-11,
+      4.975209557356587e-14,
+      3.3720670499645295e-09,
+      5.541906824924912e-09,
+      4.346117943249513e-06
+    ]
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "var_2",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 15.48204484542496,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.027060420396761927,
+      1.202701736353061e-24,
+      0.000405359969209619,
+      3.4186243969917145e-17,
+      2.2994984884083983e-10,
+      1.1318565472066595e-06,
+      3.5137934433443525e-07
+    ]
+  },
+  {
+    "company_id": "LISTED_07",
+    "model": "var_2",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 15.697237515914964,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.004483019391260441,
+      4.525397728470717e-25,
+      9.825146714285176e-05,
+      7.30114151631771e-19,
+      3.8280804797846757e-13,
+      1.7240446774992849e-09,
+      1.3714909687514535e-07
+    ]
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "seasonal_naive",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "seasonal_naive",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "seasonal_naive",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "holt_damped",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "holt_damped",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "holt_damped",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "holt_winters",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "holt_winters",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "holt_winters",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "var_1",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 7.826448014782582,
+    "stable": true,
+    "adf_difference_p_values": [
+      2.5624891149180706e-15,
+      5.0503290174429857e-14,
+      9.603709397547596e-09,
+      2.671309320292218e-06,
+      7.257524144121806e-09,
+      3.296259120222057e-06,
+      1.5042023871824097e-08
+    ]
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "var_1",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 7.01573530346175,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.00032922823181748175,
+      3.705805863579931e-14,
+      2.9360541855606515e-10,
+      6.087549193402196e-09,
+      1.4902871448274688e-09,
+      7.74245871689407e-08,
+      1.042247276713738e-09
+    ]
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "var_1",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 7.063735470776515,
+    "stable": true,
+    "adf_difference_p_values": [
+      2.8164223842822004e-05,
+      1.475455757169227e-14,
+      4.273368556737619e-11,
+      1.6874225425704727e-09,
+      2.7360742817794696e-10,
+      3.065118328123334e-08,
+      6.944000441469723e-11
+    ]
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "var_2",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 13.48310362857916,
+    "stable": true,
+    "adf_difference_p_values": [
+      2.5624891149180706e-15,
+      5.0503290174429857e-14,
+      9.603709397547596e-09,
+      2.671309320292218e-06,
+      7.257524144121806e-09,
+      3.296259120222057e-06,
+      1.5042023871824097e-08
+    ]
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "var_2",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 11.207533446067117,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.00032922823181748175,
+      3.705805863579931e-14,
+      2.9360541855606515e-10,
+      6.087549193402196e-09,
+      1.4902871448274688e-09,
+      7.74245871689407e-08,
+      1.042247276713738e-09
+    ]
+  },
+  {
+    "company_id": "LISTED_08",
+    "model": "var_2",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 10.448162517284493,
+    "stable": true,
+    "adf_difference_p_values": [
+      2.8164223842822004e-05,
+      1.475455757169227e-14,
+      4.273368556737619e-11,
+      1.6874225425704727e-09,
+      2.7360742817794696e-10,
+      3.065118328123334e-08,
+      6.944000441469723e-11
+    ]
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "seasonal_naive",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "seasonal_naive",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "seasonal_naive",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "holt_damped",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "holt_damped",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "holt_damped",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "none"
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "holt_winters",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "holt_winters",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "holt_winters",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "seasonal": "add"
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "var_1",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 12.193516897626736,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.03183567126757249,
+      1.1093672661776416e-13,
+      0.008566892442127398,
+      2.109160100394351e-09,
+      2.972635976163073e-13,
+      1.3474511608473294e-12,
+      5.592685542135087e-13
+    ]
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "var_1",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 10.344950023148328,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.008703331173568887,
+      2.37279501288835e-16,
+      0.03973453311798205,
+      1.6989508380078934e-16,
+      2.1045101495689176e-08,
+      1.2764888367621295e-13,
+      2.6527787576112994e-14
+    ]
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "var_1",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 1,
+    "condition_number": 10.840127260631446,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.0019342941873120665,
+      7.976193957278113e-06,
+      0.0186857994055461,
+      8.667875381510123e-11,
+      4.852120105753976e-12,
+      3.882077822308437e-09,
+      4.408864454718149e-15
+    ]
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "var_2",
+    "origin": "2014Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 18.814927580370384,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.03183567126757249,
+      1.1093672661776416e-13,
+      0.008566892442127398,
+      2.109160100394351e-09,
+      2.972635976163073e-13,
+      1.3474511608473294e-12,
+      5.592685542135087e-13
+    ]
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "var_2",
+    "origin": "2016Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 16.286634124080994,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.008703331173568887,
+      2.37279501288835e-16,
+      0.03973453311798205,
+      1.6989508380078934e-16,
+      2.1045101495689176e-08,
+      1.2764888367621295e-13,
+      2.6527787576112994e-14
+    ]
+  },
+  {
+    "company_id": "LISTED_09",
+    "model": "var_2",
+    "origin": "2018Q4",
+    "status": "eligible",
+    "eligible": true,
+    "lag": 2,
+    "condition_number": 16.908084874076685,
+    "stable": true,
+    "adf_difference_p_values": [
+      0.0019342941873120665,
+      7.976193957278113e-06,
+      0.0186857994055461,
+      8.667875381510123e-11,
+      4.852120105753976e-12,
+      3.882077822308437e-09,
+      4.408864454718149e-15
+    ]
+  }
+]

@@ -1,0 +1,395 @@
+[
+  {
+    "company_id": "PRIVATE_0068",
+    "industry": "Healthcare",
+    "employees": 26.0,
+    "age": 29.0,
+    "currency": "INR",
+    "unit": "million",
+    "fiscal_calendar": "calendar-year",
+    "metadata_as_of": "2024-12-31",
+    "filings": []
+  },
+  {
+    "company_id": "PRIVATE_0315",
+    "industry": "Services",
+    "employees": 78.0,
+    "age": 9.0,
+    "currency": "INR",
+    "unit": "million",
+    "fiscal_calendar": "calendar-year",
+    "metadata_as_of": "2024-12-31",
+    "filings": [
+      {
+        "period_start": "2024-01-01",
+        "period_end": "2024-12-31",
+        "frequency": "annual",
+        "filed_at": "2025-03-16",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 88.065492,
+          "cost_of_revenue": 31.64956,
+          "cash_operating_expense": 41.137165,
+          "depreciation_amortization": 3.205825,
+          "interest_expense": 3.335479,
+          "other_income_net": -1.604244,
+          "tax_expense": 1.823336
+        }
+      }
+    ]
+  },
+  {
+    "company_id": "PRIVATE_0539",
+    "industry": "Services",
+    "employees": 11.0,
+    "age": 16.0,
+    "currency": "INR",
+    "unit": "million",
+    "fiscal_calendar": "calendar-year",
+    "metadata_as_of": "2024-12-31",
+    "filings": [
+      {
+        "period_start": "2023-01-01",
+        "period_end": "2023-12-31",
+        "frequency": "annual",
+        "filed_at": "2024-03-15",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 14.061942,
+          "cost_of_revenue": 5.170747,
+          "cash_operating_expense": 5.518161,
+          "depreciation_amortization": 0.602751,
+          "interest_expense": 0.307832,
+          "other_income_net": -0.064211,
+          "tax_expense": 0.563269
+        }
+      },
+      {
+        "period_start": "2024-01-01",
+        "period_end": "2024-12-31",
+        "frequency": "annual",
+        "filed_at": "2025-03-16",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 13.923977,
+          "cost_of_revenue": 5.149907,
+          "cash_operating_expense": 5.504806,
+          "depreciation_amortization": 0.582933,
+          "interest_expense": 0.100261,
+          "other_income_net": 0.085607,
+          "tax_expense": 0.507837
+        }
+      }
+    ]
+  },
+  {
+    "company_id": "PRIVATE_0633",
+    "industry": "Healthcare",
+    "employees": 523.0,
+    "age": 26.0,
+    "currency": "INR",
+    "unit": "million",
+    "fiscal_calendar": "calendar-year",
+    "metadata_as_of": "2024-12-31",
+    "filings": [
+      {
+        "period_start": "2021-01-01",
+        "period_end": "2021-12-31",
+        "frequency": "annual",
+        "filed_at": "2022-03-16",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 888.852443,
+          "cost_of_revenue": 452.281954,
+          "cash_operating_expense": 284.510823,
+          "depreciation_amortization": 31.244675,
+          "interest_expense": 9.496792,
+          "other_income_net": -15.108321,
+          "tax_expense": 20.893662
+        }
+      },
+      {
+        "period_start": "2022-01-01",
+        "period_end": "2022-12-31",
+        "frequency": "annual",
+        "filed_at": "2023-03-16",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 878.118725,
+          "cost_of_revenue": 436.866166,
+          "cash_operating_expense": 222.797302,
+          "depreciation_amortization": 39.075541,
+          "interest_expense": 16.913781,
+          "other_income_net": -3.135453,
+          "tax_expense": 35.262431
+        }
+      },
+      {
+        "period_start": "2023-01-01",
+        "period_end": "2023-12-31",
+        "frequency": "annual",
+        "filed_at": "2024-03-15",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 833.836728,
+          "cost_of_revenue": 435.843931,
+          "cash_operating_expense": 291.282062,
+          "depreciation_amortization": 23.86618,
+          "interest_expense": 15.825625,
+          "other_income_net": 2.12117,
+          "tax_expense": 19.324326
+        }
+      },
+      {
+        "period_start": "2024-01-01",
+        "period_end": "2024-12-31",
+        "frequency": "annual",
+        "filed_at": "2025-03-16",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 857.367082,
+          "cost_of_revenue": 488.346082,
+          "cash_operating_expense": 274.252505,
+          "depreciation_amortization": 24.060571,
+          "interest_expense": 9.819763,
+          "other_income_net": -4.276367,
+          "tax_expense": 12.983949
+        }
+      }
+    ]
+  },
+  {
+    "company_id": "PRIVATE_0009",
+    "industry": "Technology",
+    "employees": 171.0,
+    "age": 16.0,
+    "currency": "INR",
+    "unit": "million",
+    "fiscal_calendar": "calendar-year",
+    "metadata_as_of": "2024-12-31",
+    "filings": [
+      {
+        "period_start": "2022-01-01",
+        "period_end": "2022-03-31",
+        "frequency": "quarterly",
+        "filed_at": "2022-05-05",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 70.832662,
+          "cost_of_revenue": 23.707257,
+          "cash_operating_expense": 32.30014,
+          "depreciation_amortization": 2.079043,
+          "interest_expense": 2.009547,
+          "other_income_net": -0.208045,
+          "tax_expense": 3.018163
+        }
+      },
+      {
+        "period_start": "2022-07-01",
+        "period_end": "2022-09-30",
+        "frequency": "quarterly",
+        "filed_at": "2022-11-04",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 76.992023,
+          "cost_of_revenue": 25.768758,
+          "cash_operating_expense": 35.108847,
+          "depreciation_amortization": 2.259829,
+          "interest_expense": 2.18429,
+          "other_income_net": -0.226136,
+          "tax_expense": 3.280612
+        }
+      },
+      {
+        "period_start": "2022-10-01",
+        "period_end": "2022-12-31",
+        "frequency": "quarterly",
+        "filed_at": "2023-02-04",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 86.231066,
+          "cost_of_revenue": 28.861009,
+          "cash_operating_expense": 39.321909,
+          "depreciation_amortization": 2.531008,
+          "interest_expense": 2.446405,
+          "other_income_net": -0.253272,
+          "tax_expense": 3.674285
+        }
+      },
+      {
+        "period_start": "2023-01-01",
+        "period_end": "2023-03-31",
+        "frequency": "quarterly",
+        "filed_at": "2023-05-05",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 83.385852,
+          "cost_of_revenue": 24.498385,
+          "cash_operating_expense": 40.982636,
+          "depreciation_amortization": 2.546811,
+          "interest_expense": 1.336775,
+          "other_income_net": 1.236954,
+          "tax_expense": 3.828134
+        }
+      },
+      {
+        "period_start": "2023-04-01",
+        "period_end": "2023-06-30",
+        "frequency": "quarterly",
+        "filed_at": "2023-08-04",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 87.011324,
+          "cost_of_revenue": 25.563532,
+          "cash_operating_expense": 42.76449,
+          "depreciation_amortization": 2.657542,
+          "interest_expense": 1.394896,
+          "other_income_net": 1.290735,
+          "tax_expense": 3.994575
+        }
+      },
+      {
+        "period_start": "2023-07-01",
+        "period_end": "2023-09-30",
+        "frequency": "quarterly",
+        "filed_at": "2023-11-04",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 90.636796,
+          "cost_of_revenue": 26.628679,
+          "cash_operating_expense": 44.546344,
+          "depreciation_amortization": 2.768273,
+          "interest_expense": 1.453016,
+          "other_income_net": 1.344516,
+          "tax_expense": 4.161015
+        }
+      },
+      {
+        "period_start": "2023-10-01",
+        "period_end": "2023-12-31",
+        "frequency": "quarterly",
+        "filed_at": "2024-02-04",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 101.513211,
+          "cost_of_revenue": 29.82412,
+          "cash_operating_expense": 49.891905,
+          "depreciation_amortization": 3.100465,
+          "interest_expense": 1.627378,
+          "other_income_net": 1.505858,
+          "tax_expense": 4.660337
+        }
+      },
+      {
+        "period_start": "2024-01-01",
+        "period_end": "2024-03-31",
+        "frequency": "quarterly",
+        "filed_at": "2024-05-05",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 94.734168,
+          "cost_of_revenue": 28.879532,
+          "cash_operating_expense": 42.495916,
+          "depreciation_amortization": 3.68863,
+          "interest_expense": 3.208647,
+          "other_income_net": 0.445337,
+          "tax_expense": 4.913492
+        }
+      },
+      {
+        "period_start": "2024-04-01",
+        "period_end": "2024-06-30",
+        "frequency": "quarterly",
+        "filed_at": "2024-08-04",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 98.853044,
+          "cost_of_revenue": 30.135164,
+          "cash_operating_expense": 44.343564,
+          "depreciation_amortization": 3.849005,
+          "interest_expense": 3.348153,
+          "other_income_net": 0.4647,
+          "tax_expense": 5.127122
+        }
+      },
+      {
+        "period_start": "2024-07-01",
+        "period_end": "2024-09-30",
+        "frequency": "quarterly",
+        "filed_at": "2024-11-04",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 102.971921,
+          "cost_of_revenue": 31.390796,
+          "cash_operating_expense": 46.191213,
+          "depreciation_amortization": 4.009381,
+          "interest_expense": 3.48766,
+          "other_income_net": 0.484062,
+          "tax_expense": 5.340752
+        }
+      },
+      {
+        "period_start": "2024-10-01",
+        "period_end": "2024-12-31",
+        "frequency": "quarterly",
+        "filed_at": "2025-02-04",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 115.328552,
+          "cost_of_revenue": 35.157691,
+          "cash_operating_expense": 51.734158,
+          "depreciation_amortization": 4.490506,
+          "interest_expense": 3.906179,
+          "other_income_net": 0.54215,
+          "tax_expense": 5.981643
+        }
+      },
+      {
+        "period_start": "2024-01-01",
+        "period_end": "2024-12-31",
+        "frequency": "annual",
+        "filed_at": "2025-03-16",
+        "revision": 0,
+        "is_cumulative": false,
+        "metrics": {
+          "revenue": 411.887685,
+          "cost_of_revenue": 125.563183,
+          "cash_operating_expense": 184.764851,
+          "depreciation_amortization": 16.037522,
+          "interest_expense": 13.950638,
+          "other_income_net": 1.936248,
+          "tax_expense": 21.36301
+        }
+      }
+    ]
+  },
+  {
+    "company_id": "PRIVATE_0585",
+    "industry": "Healthcare",
+    "employees": null,
+    "age": 10.0,
+    "currency": "INR",
+    "unit": "million",
+    "fiscal_calendar": "calendar-year",
+    "metadata_as_of": "2024-12-31",
+    "filings": []
+  }
+]

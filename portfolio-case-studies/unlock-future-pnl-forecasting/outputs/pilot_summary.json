@@ -1,0 +1,15 @@
+{
+  "companies": 9,
+  "quarterly_filings": 832,
+  "chosen_models": {
+    "seasonal_naive": 4,
+    "var_1": 2,
+    "var_2": 2,
+    "holt_winters": 1
+  },
+  "holdout_revenue_band_coverage": 0.7638888888888888,
+  "median_eight_quarter_revenue_wape_pct": 6.528629659018659,
+  "median_eight_quarter_ebitda_wape_pct": 23.275842681024137,
+  "median_eight_quarter_net_profit_wape_pct": 31.616644167629346,
+  "max_annual_identity_error": 1.1368683772161603e-12
+}

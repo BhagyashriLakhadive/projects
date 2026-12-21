@@ -1,0 +1,21 @@
+test_annual_and_four_quarters_not_double_counted (test_case_study.FinancialTests.test_annual_and_four_quarters_not_double_counted) ... ok
+test_cumulative_rejected (test_case_study.FinancialTests.test_cumulative_rejected) ... ok
+test_later_filing_excluded_and_revision_selected (test_case_study.FinancialTests.test_later_filing_excluded_and_revision_selected) ... ok
+test_missing_metric_not_zero (test_case_study.FinancialTests.test_missing_metric_not_zero) ... ok
+test_net_losses_not_disguised (test_case_study.FinancialTests.test_net_losses_not_disguised) ... ok
+test_pnl_identities (test_case_study.FinancialTests.test_pnl_identities) ... ok
+test_three_quarters_not_full_year (test_case_study.FinancialTests.test_three_quarters_not_full_year) ... ok
+test_cold_start_feature_has_no_fabricated_history (test_case_study.ForecastTests.test_cold_start_feature_has_no_fabricated_history) ... ok
+test_ets_coherent (test_case_study.ForecastTests.test_ets_coherent) ... ok
+test_seasonal_naive_8 (test_case_study.ForecastTests.test_seasonal_naive_8) ... ok
+test_var_actual_model (test_case_study.ForecastTests.test_var_actual_model) ... ok
+test_var_insufficient_history_rejected (test_case_study.ForecastTests.test_var_insufficient_history_rejected) ... ok
+test_peer_financial_refinement_only_when_observed (test_case_study.RecordedOutputTests.test_peer_financial_refinement_only_when_observed) ... ok
+test_pilot_forecast_identity_and_horizon (test_case_study.RecordedOutputTests.test_pilot_forecast_identity_and_horizon) ... ok
+test_sparse_output_abstention_and_identity (test_case_study.RecordedOutputTests.test_sparse_output_abstention_and_identity) ... ok
+test_validation_policy_used_on_test (test_case_study.RecordedOutputTests.test_validation_policy_used_on_test) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.340s
+
+OK
