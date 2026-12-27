@@ -29,3 +29,5 @@ The API can be run locally with `uvicorn app:app --reload` from this directory. 
 ## Results on the synthetic dataset
 
 Across eight hand-labeled fictional test queries, Hit@3 was 1.00 and MRR@3 was 1.00. These are small, deliberately interpretable tests, not evidence of robust retrieval on real resumes.
+
+For a separate end-to-end policy-document reference with optional local Qdrant and Ollama, see the [document QA service](../document-rag-service/).

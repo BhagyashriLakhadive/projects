@@ -1,0 +1,40 @@
+{
+  "data": "synthetic demonstration unless caller supplies authorized data",
+  "model_version": "ridge-e1522e5601d8",
+  "selected": "ridge",
+  "split": {
+    "train_last_week": "2024-05-27",
+    "validation_first_week": "2024-06-03",
+    "validation_last_week": "2024-09-09",
+    "test_first_week": "2024-09-16",
+    "test_last_week": "2024-12-23"
+  },
+  "validation": {
+    "persistence": {
+      "observations": 60,
+      "mae": 7.616666666666666,
+      "rmse": 9.058145505565696,
+      "wape_pct": 5.957502281319254
+    },
+    "ridge": {
+      "observations": 60,
+      "mae": 6.442555571414683,
+      "rmse": 7.856405464923758,
+      "wape_pct": 5.039151796178868
+    }
+  },
+  "holdout": {
+    "persistence": {
+      "observations": 60,
+      "mae": 10.05,
+      "rmse": 12.429132444918805,
+      "wape_pct": 8.021817214314222
+    },
+    "ridge": {
+      "observations": 60,
+      "mae": 7.928833903611375,
+      "rmse": 9.709571629516823,
+      "wape_pct": 6.328722019644572
+    }
+  }
+}

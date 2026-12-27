@@ -29,9 +29,20 @@ This collection documents business problems, analytical approaches, model evalua
 | [Recruitment document understanding](recruitment-rag-demo/) | Document retrieval, evidence grounding and API | [Notebook](recruitment-rag-demo/walkthrough.ipynb) |
 | [Financial client onboarding](document-onboarding-workflow-demo/) | Document lifecycle, access scope and auditability | [Notebook](document-onboarding-workflow-demo/walkthrough.ipynb) |
 
+## Engineering reference projects
+
+These new AI-assisted, synthetic-data implementations demonstrate reproducible engineering workflows rather than prior production deployments.
+
+| Project | Engineering focus |
+|---|---|
+| [Weekly demand forecasting service](forecasting-service/) | SQL ingestion and windows, chronological ML, baseline comparison, FastAPI, prediction logging, Docker Compose, optional local PostgreSQL and MLflow |
+| [Evidence-grounded document QA](document-rag-service/) | TXT/PDF ingestion, chunking, retrieval metrics, citation checks, FastAPI, Docker and optional local Qdrant/Ollama |
+
+[Invoice and payment-delay MIS analysis](https://github.com/BhagyashriLakhadive/MIS_analysis) is a separate business analytics case study; its source workbook is intentionally not published.
+
 ## Reproducibility
 
-The public code is an independently reconstructed implementation using synthetic records or fictional metadata. It does not contain original company source code, private datasets, credentials or personal information. Reported historical project outcomes and the results of these reproducible experiments are distinct.
+The public code is an collection of reference implementations using synthetic records or fictional metadata. It does not contain original company source code, private datasets, credentials or personal information. Reported historical project outcomes and the results of these reproducible experiments are distinct.
 
 From this directory:
 

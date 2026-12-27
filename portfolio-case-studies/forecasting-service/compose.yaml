@@ -1,0 +1,26 @@
+# Local synthetic-data demonstration only; these are disposable example credentials.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: forecasting
+      POSTGRES_USER: demo
+      POSTGRES_PASSWORD: local_demo_only
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U demo -d forecasting"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    volumes:
+      - postgres-demo:/var/lib/postgresql/data
+  api:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://demo:local_demo_only@db:5432/forecasting
+    ports:
+      - "127.0.0.1:8000:8000"
+volumes:
+  postgres-demo:

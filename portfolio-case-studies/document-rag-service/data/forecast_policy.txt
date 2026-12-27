@@ -1,0 +1,1 @@
+Fictional demand forecast validation policy. The analyst compares persistence and regression using chronological validation. Select the approach using mean absolute error on validation data. The final holdout is not used to choose the model. Monitor errors only after actual sales arrive.

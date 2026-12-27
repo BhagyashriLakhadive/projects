@@ -1,0 +1,1 @@
+Fictional Northwind Services billing policy. Invoices must be prepared by the fifth business day after month end. The finance reviewer approves the invoice before release. A missing timesheet is referred to the account coordinator. The invoice reference and approval timestamp are required audit fields.

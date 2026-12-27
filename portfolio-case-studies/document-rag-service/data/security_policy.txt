@@ -1,0 +1,1 @@
+Fictional information security policy. API credentials must be stored outside the repository. Do not distribute confidential source files. Use synthetic records in public demonstrations. Suspected data exposure must be reported to the security contact. Review access controls before release.

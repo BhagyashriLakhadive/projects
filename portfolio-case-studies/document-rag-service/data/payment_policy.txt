@@ -1,0 +1,1 @@
+Fictional Northwind Services collection policy. Standard payment terms are thirty calendar days after invoice issuance unless the signed contract specifies otherwise. A partial receipt must be linked to the original invoice reference. The collections coordinator reviews matured overdue items and records disputes.

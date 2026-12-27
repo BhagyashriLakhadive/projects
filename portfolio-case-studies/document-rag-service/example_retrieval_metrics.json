@@ -1,0 +1,75 @@
+{
+  "dataset": "13 hand-labeled fictional queries; small illustrative benchmark",
+  "answerable_queries": 10,
+  "unanswerable_queries": 3,
+  "hit_at_3": 1.0,
+  "mrr_at_3": 1.0,
+  "unanswerable_abstention_rate": 1.0,
+  "details": [
+    {
+      "question": "When must invoices be prepared?",
+      "expected_source": "invoice_policy.txt",
+      "rank": 1
+    },
+    {
+      "question": "Who approves an invoice before release?",
+      "expected_source": "invoice_policy.txt",
+      "rank": 1
+    },
+    {
+      "question": "What are standard payment terms?",
+      "expected_source": "payment_policy.txt",
+      "rank": 1
+    },
+    {
+      "question": "How should a partial receipt be linked?",
+      "expected_source": "payment_policy.txt",
+      "rank": 1
+    },
+    {
+      "question": "Which documents are required for submission?",
+      "expected_source": "document_policy.txt",
+      "rank": 1
+    },
+    {
+      "question": "Can draft documents be replaced?",
+      "expected_source": "document_policy.txt",
+      "rank": 1
+    },
+    {
+      "question": "Which metric selects the forecasting model?",
+      "expected_source": "forecast_policy.txt",
+      "rank": 1
+    },
+    {
+      "question": "When should analysts monitor errors?",
+      "expected_source": "forecast_policy.txt",
+      "rank": 1
+    },
+    {
+      "question": "Where do API credentials belong?",
+      "expected_source": "security_policy.txt",
+      "rank": 1
+    },
+    {
+      "question": "What type of records belong in public demonstrations?",
+      "expected_source": "security_policy.txt",
+      "rank": 1
+    },
+    {
+      "question": "What is Jupiter's orbital period?",
+      "expected_source": null,
+      "abstained": true
+    },
+    {
+      "question": "How do hummingbirds migrate?",
+      "expected_source": null,
+      "abstained": true
+    },
+    {
+      "question": "What is the chemical formula for ozone?",
+      "expected_source": null,
+      "abstained": true
+    }
+  ]
+}

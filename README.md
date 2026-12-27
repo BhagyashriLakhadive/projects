@@ -31,6 +31,17 @@ A collection of case studies and reproducible experiments documenting the busine
 | [Recruit AI — document understanding](portfolio-case-studies/recruitment-rag-demo/) | Evidence-linked document retrieval, RAG research, a reproducible lexical baseline and optional dense retrieval and generation. |
 | [Financial client onboarding & document management](portfolio-case-studies/document-onboarding-workflow-demo/) | Document checklist and state transitions, reviewer assignment, access control and audit metadata; independently reconstructed workflow reference. |
 
+## Engineering reference projects
+
+These new AI-assisted, synthetic-data implementations demonstrate reproducible engineering workflows rather than prior production deployments.
+
+| Project | Engineering focus |
+|---|---|
+| [Weekly demand forecasting service](portfolio-case-studies/forecasting-service/) | SQL ingestion and windows, chronological ML, baseline comparison, FastAPI, prediction logging, Docker Compose, optional local PostgreSQL and MLflow |
+| [Evidence-grounded document QA](portfolio-case-studies/document-rag-service/) | TXT/PDF ingestion, chunking, retrieval metrics, citation checks, FastAPI, Docker and optional local Qdrant/Ollama |
+
+[Invoice and payment-delay MIS analysis](https://github.com/BhagyashriLakhadive/MIS_analysis) is a separate business analytics case study; its source workbook is intentionally not published.
+
 ## Explore a project
 
 Each case study opens with its problem statement and methodology, followed by code, executed notebooks or computed artifacts. The [technical index](portfolio-case-studies/README.md) provides the direct notebook links and instructions for reproducing the examples. The P&L forecasting project has its own dependencies and execution instructions.
