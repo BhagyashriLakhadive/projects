@@ -68,7 +68,7 @@ docker build -t document-qa-demo .
 docker run --rm -p 127.0.0.1:8001:8001 document-qa-demo
 ```
 
-Docker runtime verification is pending. The container serves the offline baseline only.
+The [first GitHub Actions run](https://github.com/BhagyashriLakhadive/projects/actions/runs/52126206672) successfully built the container and exercised the offline question API. The container serves the offline baseline only.
 
 ## Code and tests
 
@@ -78,4 +78,4 @@ Docker runtime verification is pending. The container serves the offline baselin
 - [API](rag_service/api.py): typed read-only question endpoint.
 - [Evaluation](evaluate.py) and [tests](tests/test_rag.py): labeled retrieval, abstention, API behavior, citation validation and optional Qdrant integration with mocked embeddings.
 
-The offline tests passed locally; the optional Qdrant integration test was skipped because its dependency was absent. The local index is rebuilt at startup/use, not persisted. Scanned PDFs need OCR (not included), and documents should be trusted and non-sensitive. Production readiness would require authentication, document-level authorizations, hardened ingestion, prompt-injection defenses, larger evaluation sets, monitoring, and a persistent index. This is an AI-assisted portfolio reference implementation, not a claim of deployed production experience.
+The offline tests passed locally. The optional Qdrant test was skipped locally because its dependency was absent, but all six tests (including the Qdrant integration with mocked embeddings) passed in GitHub Actions. The local index is rebuilt at startup/use, not persisted. Scanned PDFs need OCR (not included), and documents should be trusted and non-sensitive. Production readiness would require authentication, document-level authorizations, hardened ingestion, prompt-injection defenses, larger evaluation sets, monitoring, and a persistent index. This is an AI-assisted portfolio reference implementation, not a claim of deployed production experience.
