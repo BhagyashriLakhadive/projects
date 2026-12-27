@@ -42,6 +42,8 @@ These new AI-assisted, synthetic-data implementations demonstrate reproducible e
 
 [Invoice and payment-delay MIS analysis](https://github.com/BhagyashriLakhadive/MIS_analysis) is a separate business analytics case study; its source workbook is intentionally not published.
 
+[Automated engineering checks](https://github.com/BhagyashriLakhadive/projects/actions/workflows/portfolio-ci.yml) — SQLite, PostgreSQL, APIs, mocked dense retrieval and Docker smoke tests. The [first run](https://github.com/BhagyashriLakhadive/projects/actions/runs/52126206672) passed both jobs.
+
 ## Explore a project
 
 Each case study opens with its problem statement and methodology, followed by code, executed notebooks or computed artifacts. The [technical index](portfolio-case-studies/README.md) provides the direct notebook links and instructions for reproducing the examples. The P&L forecasting project has its own dependencies and execution instructions.
